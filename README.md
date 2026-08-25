@@ -39,7 +39,7 @@ Exemplo de saida:
 ```
 **Observação:**  
 O pacote offline para instalação do Hamster DX (modelo HFDU06) é homologado apenas para firmware `bcdDevice: 41.00`.  
-Consulte o documento *GCPR0002 – Periféricos homologados.pdf* para mais detalhes.
+Consulte o documento *GCPR0002* para mais detalhes (Contatar a fabricante para obter).
 
 ---
 
@@ -69,18 +69,5 @@ Consulte o documento *GCPR0002 – Periféricos homologados.pdf* para mais detal
 
 ## 🖐️ Funções do PDV
 
-Após reiniciar, utilize as funções abaixo para configurar e operar o leitor:
-
-- **12950** → Altera tipo de SDK (usar valor `3` para HamsterDX)  
-- **12901** → Ativa o leitor biométrico  
-- **12977** → Testa o leitor biométrico  
-- **12910** → Cadastra biometria de funcionários  
-- **12902** → Desativa o leitor biométrico  
-
-**Explicação rápida:**
-1. Configure o tipo do leitor com a função **12950** (valor `3`).  
-2. Ative o leitor com **12901**.  
-3. Teste o funcionamento com **12977**.  
-4. Cadastre novas biometrias com **12910**.  
-5. Caso precise desativar, utilize **12902**.  
+>Contatar a fabricante para obter a lista de funções
 
